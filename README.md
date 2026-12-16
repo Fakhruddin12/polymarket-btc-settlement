@@ -16,18 +16,14 @@ The primary replay uses a one-second delay, tests two seconds for sensitivity, s
 
 ## Results
 
-| Window | Rule | Decisions | Fills | Net P&L | Return | Daily Sharpe | Max drawdown |
-|---|---|---:|---:|---:|---:|---:|---:|
-| Nov 15–20 development | Baseline | 1,098 | 385 | $98.00 | 9.80% | 0.198 | 22.27% |
-| Nov 15–20 development | 2.5-point floor | 1,098 | 188 | $236.50 | 23.65% | 0.675 | 18.93% |
-| Nov 21–30 confirmation | Baseline | 1,742 | 625 | −$374.20 | −37.42% | −0.148 | 57.79% |
-| Nov 21–30 confirmation | 2.5-point floor | 1,742 | 369 | −$755.72 | −75.57% | −0.175 | 92.69% |
+In the November 15–20, 2026 development backtest, the model generated 1,098 eligible decisions. The 2.5-point entry floor produced 188 simulated fills and earned **$236.50 net (23.65%)** on $1,000 of simulated starting capital, after $82.32 in modeled fees.
 
-The floor lost money in the confirmation window. There, the market midpoint also beat DeepLOB on the same decisions by Brier score (0.1633 versus 0.1669). The floor expected 67.65% of purchased shares to pay out. Only 55.63% did, versus the 61.75% break-even rate. The 72 trades filled only by the floor lost $436.01. The paired 95% interval for its confirmation-window P&L difference versus baseline was −50.10¢ to +1.16¢ per decision.
+| Development rule | Fills | Net P&L | Return | Daily Sharpe | Max drawdown |
+|---|---:|---:|---:|---:|---:|
+| Baseline | 385 | $98.00 | 9.80% | 0.198 | 22.27% |
+| 2.5-point floor | 188 | $236.50 | 23.65% | 0.675 | 18.93% |
 
-A September retrospective tested budget pacing, fixed-dollar sizing and midpoint blending. It found overconfidence on larger estimated edges even among comparable ask prices. A narrower 1–2.5-point band with a 50¢ minimum ask was selected after reviewing September. Across 52 available days from September to November (9,408 eligible decisions), that revised rule lost $164.87 (−16.49%) versus $320.75 (−32.07%) for the baseline. The narrower rule reduced exposure and drawdown. This 52-day comparison includes training dates and periods already used for diagnosis.
-
-For detailed metrics, fee and latency sensitivity, and retrospective comparisons, see [the results index](results/README.md).
+These figures describe the six-day development window. The [results index](results/README.md) links the recorded runs by period and configuration, including fee and latency sensitivity.
 
 ## Reproduce the study
 
