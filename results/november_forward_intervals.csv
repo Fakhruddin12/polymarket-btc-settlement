@@ -1,0 +1,13 @@
+window,rule,comparator,observed_days,return_low_pct,return_high_pct,paired_return_low_pp,paired_return_high_pp,difference_per_decision_low_usd,difference_per_decision_high_usd
+development,baseline,baseline,6,-10.2138,51.1372,0.0000,0.0000,0.0000,0.0000
+development,baseline_delay_2s,baseline_delay_2s,6,-18.5254,39.8248,0.0000,0.0000,0.0000,0.0000
+development,edge_floor,baseline,6,1.5406,59.1028,-5.0464,26.8113,0.0015,0.2324
+development,edge_floor_delay_2s,baseline_delay_2s,6,0.2378,31.4265,-8.3983,18.7449,-0.0430,0.1831
+development,medium_edge_band,baseline,6,-12.7126,49.7314,-10.5240,12.4836,-0.0721,0.0969
+development,medium_edge_band_delay_2s,baseline_delay_2s,6,-3.0554,36.4057,-15.7672,15.4108,-0.1137,0.1528
+confirmation,baseline,baseline,10,-83.2854,76.0363,0.0000,0.0000,0.0000,0.0000
+confirmation,baseline_delay_2s,baseline_delay_2s,10,-74.4650,18.8736,0.0000,0.0000,0.0000,0.0000
+confirmation,edge_floor,baseline,10,-97.0961,110.3924,-142.9891,94.0897,-0.5010,0.0116
+confirmation,edge_floor_delay_2s,baseline_delay_2s,10,-76.7205,0.2703,-52.5004,14.6562,-0.2135,0.0573
+confirmation,medium_edge_band,baseline,10,-81.7694,-35.7933,-139.4252,12.9735,-0.4887,0.1685
+confirmation,medium_edge_band_delay_2s,baseline_delay_2s,10,-49.8392,-17.3804,-39.4084,26.1203,-0.1628,0.2657

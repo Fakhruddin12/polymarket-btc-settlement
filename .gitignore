@@ -1,0 +1,10 @@
+data_local/
+.ipynb_checkpoints/
+.venv/
+.env
+__pycache__/
+*.keras
+*.npz
+*.parquet
+*.jsonl.gz
+*.zip

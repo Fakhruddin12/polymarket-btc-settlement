@@ -1,0 +1,15 @@
+scope,rule,observed_days,delta_pnl_usd,delta_pnl_low_95_usd,delta_pnl_high_95_usd,delta_cents_per_decision,delta_low_95_cents,delta_high_95_cents
+all_available_continuous,band,52,62.9838,-1276.1268,1476.5224,0.6695,-13.5304,15.6265
+all_available_continuous,band_ask_ge_50c,52,155.8760,-1264.8663,1658.6326,1.6568,-13.3893,17.5701
+model_training_dates,band,20,-56.8842,-689.4829,626.1344,-1.5576,-18.7956,17.2409
+model_training_dates,band_ask_ge_50c,20,-13.4225,-651.8848,628.6342,-0.3675,-17.7364,17.3058
+model_validation,band,6,-212.5813,-533.5591,-48.7121,-19.5747,-48.5054,-4.5271
+model_validation,band_ask_ge_50c,6,-234.6213,-596.5384,-98.3946,-21.6042,-54.2308,-9.1445
+nov15_to_nov30_continuous,band,16,129.6395,-608.6148,1178.1144,4.5648,-21.3296,40.5538
+nov15_to_nov30_continuous,band_ask_ge_50c,16,200.5013,-627.8228,1329.1410,7.0599,-22.0111,45.7853
+november_inspected_holdout,band,10,319.4403,-369.2333,1268.0562,18.3376,-21.5750,69.6877
+november_inspected_holdout,band_ask_ge_50c,10,351.8483,-430.9847,1381.8754,20.1979,-24.8945,76.5093
+pretraining_retrospective,band,10,202.8098,-465.4948,812.3004,11.0825,-25.4786,44.1468
+pretraining_retrospective,band_ask_ge_50c,10,203.4185,-512.5963,883.2666,11.1158,-28.0260,48.2374
+strategy_development,band,6,-189.8009,-355.6429,-5.0385,-17.2861,-32.5382,-0.4519
+strategy_development,band_ask_ge_50c,6,-151.3470,-372.7817,92.8276,-13.7839,-34.1063,8.3253
